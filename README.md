@@ -52,6 +52,7 @@ The material covered in the games/survey is not likely to cause distress. In cas
 
 There will be no personal identifying information collected.
 
+
 **What information is being collected in the project?**
 
 Data will be collected online using the Qualtrics survey platform (data will be deleted from Qualtrics at the end of the data collection period), and will comply with the university’s data protection requirements. Qualtrics settings will be configured such that potentially identifying information (IP addresses, location data, etc.) will not be collected. Participants will access the games and surveys using their own personal electronic devices and at a time/location of their choosing. 
