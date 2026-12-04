@@ -86,13 +86,15 @@ If you are interested in participating, please sign the consent form below.
 
 If you do not want to participate, thank you for your attention. 
 
-Researcher contact details:
+
+**Researcher contact details:**
 
 Nicola Dowie
 
 nicola.dowie.2023@uni.strath.ac.uk
 
-Chief Investigator details: 
+
+**Chief Investigator details:**
 
 Dr. Morgan Feeney (she/her)
 
