@@ -7,7 +7,8 @@
 
 **Title of the study:** Let’s CELL-ebrate learning: Are more complicated word games, like Crosswords, better at promoting microbiology learning than more straightforward games like Wordle?
 
-**Introduction:** 
+**Introduction:**
+
 I am Nicola Dowie, a 4th year Immunology and Pharmacology undergraduate student completing my honours project.
 
 My project involves the creation of two online word games that will support microbiology learning. As someone who has played a variation of web-based word / puzzle games daily for many years, I have been Inspired by the popular New York Times games. I have developed a Wordle and Crossword relating to block A of the year 2 Microbiology curriculum with the aim of creating an effective way of communicating microbiology concepts as well as being a useful revision resource. I am particularly interested in researching whether more complicated word games, like Crosswords, are better at promoting microbiology learning than more straightforward games like Wordle. 
