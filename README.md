@@ -147,4 +147,4 @@ Email: ethics@strath.ac.uk
 
 •	I consent to being a participant in the project.
 
-[Please click here to access the games and confirm your consent to participating in this study](/Games.html)
+[Please click here to access the games and confirm your consent to participating in this study](/Games and Survey.html)
