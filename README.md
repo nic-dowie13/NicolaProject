@@ -79,8 +79,11 @@ All personal data will be processed in accordance with data protection legislati
 **What happens next?**
 
 If you would like more information about the games, the study itself, the results of the study or have any questions regarding participation, please see my email below. 
+
 Should students not wish to contact myself because they are concerned about maintaining anonymity, details of the Ethics Committee email are provided below.
+
 If you are interested in participating, please sign the consent form below.
+
 If you do not want to participate, thank you for your attention. 
 
 Researcher contact details:
