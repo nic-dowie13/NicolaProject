@@ -1,5 +1,4 @@
 # NicolaProject
-Crossword and Wordle for honors project
 
 ## **Consent Form for Participation in Honors Project: Wordle and Crossword by Nicola Dowie**
 
